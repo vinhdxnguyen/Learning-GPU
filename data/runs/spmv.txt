@@ -1,0 +1,7 @@
+262144 rows, 1387392 nonzeros, 8-byte numbers
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+CPU CSR            filled 100.0 %    17.70 MB    6.62 Gflop/s
+GPU CSR            filled 100.0 %    17.70 MB  largest difference from CPU 0.0e+00
+GPU ELLPACK        filled   8.1 %   205.52 MB  largest difference from CPU 0.0e+00
+GPU SELL-32-1      filled  36.2 %    47.06 MB  largest difference from CPU 0.0e+00
+GPU SELL-32-4096   filled  96.8 %    18.31 MB  largest difference from CPU 0.0e+00

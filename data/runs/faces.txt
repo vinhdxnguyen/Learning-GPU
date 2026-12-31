@@ -1,0 +1,16 @@
+1000000 cells, 8-byte numbers
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+
+cell numbers in order
+CPU, faces, one core                 6.51 ms   largest difference 0e+00
+CPU, faces, atomics, all cores      17.54 ms   largest difference 2e-15
+CPU, cells, all cores                2.33 ms   largest difference 0e+00
+GPU, faces, atomics                     -      largest difference 2e-15
+GPU, cells                              -      largest difference 0e+00
+
+cell numbers shuffled (bad for every cache)
+CPU, faces, one core                23.94 ms   largest difference 0e+00
+CPU, faces, atomics, all cores      21.77 ms   largest difference 4e-15
+CPU, cells, all cores               11.73 ms   largest difference 0e+00
+GPU, faces, atomics                     -      largest difference 4e-15
+GPU, cells                              -      largest difference 0e+00

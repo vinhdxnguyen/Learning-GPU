@@ -1,0 +1,8 @@
+n = 1000000, 8-byte numbers
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+reference 14.392726722865724
+CPU, plain float sum       14.357357978820801   error -3.5e-02
+CPU, OpenMP reduction      14.392726722865774   error  5.0e-14      0.645 ms
+GPU, race (wrong)          1.658170574197750   error -1.3e+01
+GPU, one atomic each       14.392726722865008   error -7.2e-13
+GPU, tree in shared memory 14.392726722865728   error  3.6e-15

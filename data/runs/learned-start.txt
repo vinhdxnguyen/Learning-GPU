@@ -1,0 +1,12 @@
+data: 1100 solved cases in 9.1 s
+network: 1331265 real parameters on CPU
+  step     0   training error 0.9817      0.8 s
+  step   500   training error 0.0348     68.3 s
+  step  1000   training error 0.0236    142.0 s
+  step  1500   training error 0.0171    216.4 s
+  step  2000   training error 0.0113    294.5 s
+  step  2500   training error 0.0095    361.6 s
+training 436 s
+error of the guess: mean 3.89%, worst 8.25%; its residual 6.40 of the right-hand side
+CG iterations to 1e-8: from zero 253, from the guess 247
+time per case: network 6.4 ms, CG from zero 9.3 ms, CG from the guess 8.9 ms, sparse direct solver 7.4 ms

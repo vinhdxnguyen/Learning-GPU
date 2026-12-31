@@ -1,0 +1,10 @@
+127^3 = 2048383 unknowns, 8-byte numbers, residual down to 1e-08
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+centre value of the exact solution 0.056213
+      preconditioner  iterations  stencils   dots       time     residual     centre
+CPU   none                   316       317    949  1248.7 ms      9.6e-09   0.056208
+CPU   Chebyshev               61       367    184  1194.2 ms      9.9e-09   0.056208
+CPU   multigrid                7        36     22   140.1 ms      3.4e-09   0.056208
+GPU   none                   316       317    949          -      9.6e-09   0.056208
+GPU   Chebyshev               61       367    184          -      9.9e-09   0.056208
+GPU   multigrid                7        36     22          -      3.4e-09   0.056208

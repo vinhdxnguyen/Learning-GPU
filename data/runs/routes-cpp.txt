@@ -1,0 +1,5 @@
+OpenMP target, ran on the CPU         851.8 ms   largest error 1.0e-14
+OpenACC                               101.3 ms   largest error 1.0e-14
+C++17 parallel algorithms              29.3 ms   largest error 1.0e-14
+OpenCL, cpu-skylake-avx512-Intel       49.0 ms   largest error 1.0e-14
+Kokkos, OpenMP                         45.8 ms   largest error 1.0e-14

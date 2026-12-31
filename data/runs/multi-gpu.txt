@@ -1,0 +1,9 @@
+1 processes, 256 x 256 cells, 200 steps, halo of 2.1 kB per message
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+largest error 1.1e-14
+2 processes, 256 x 256 cells, 200 steps, halo of 2.1 kB per message
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+largest error 1.1e-14
+4 processes, 256 x 256 cells, 200 steps, halo of 2.1 kB per message
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+largest error 1.1e-14

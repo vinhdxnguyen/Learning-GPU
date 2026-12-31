@@ -1,0 +1,3 @@
+gradient at one point: automatic -0.0927107595   finite difference -0.0927107596
+one simulation 0.36 ms, simulation with all 961 derivatives 0.69 ms = 1.9 simulations; finite differences would need 962
+140 iterations, relative error of the source 0.127, strongest point at x = 0.31, y = 0.59 (true 0.30, 0.60)

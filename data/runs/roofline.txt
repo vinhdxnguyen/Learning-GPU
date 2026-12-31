@@ -1,0 +1,11 @@
+40000000 numbers of 8 bytes
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+     K   flops/byte  CPU Gflop/s     CPU GB/s
+     1        0.125          6.7         53.3
+     2        0.250         12.8         51.3
+     4        0.500         25.7         51.4
+     8        1.000         46.9         46.9
+    16        2.000         82.6         41.3
+    32        4.000        111.7         27.9
+    64        8.000        118.6         14.8
+   128       16.000        120.4          7.5

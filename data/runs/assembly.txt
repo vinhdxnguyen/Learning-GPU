@@ -1,0 +1,8 @@
+40401 nodes, 80000 triangles, 1124804 matrix entries, 7 colours
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+CPU, one core                2.58 ms
+CPU, colours, all cores      2.29 ms
+                         relative difference from one core 2.2e-16
+GPU, colours                          relative difference from one core 2.2e-16
+GPU, atomic additions                 relative difference from one core 3.3e-16
+patch test: largest inner force 1.9e-16 of the terms that cancel

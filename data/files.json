@@ -1,0 +1,126 @@
+{
+ "01-first-kernel": {
+  "zip": "7 kB",
+  "sizes": {
+   "Makefile": "44 B",
+   "README.md": "686 B",
+   "triad.cpp": "3 kB"
+  }
+ },
+ "02-heat": {
+  "zip": "8 kB",
+  "sizes": {
+   "Makefile": "43 B",
+   "README.md": "700 B",
+   "heat.cpp": "4 kB"
+  }
+ },
+ "03-reduction": {
+  "zip": "7 kB",
+  "sizes": {
+   "Makefile": "42 B",
+   "README.md": "633 B",
+   "dot.cpp": "3 kB"
+  }
+ },
+ "04-sparse": {
+  "zip": "8 kB",
+  "sizes": {
+   "Makefile": "43 B",
+   "README.md": "645 B",
+   "spmv.cpp": "6 kB"
+  }
+ },
+ "05-cg": {
+  "zip": "9 kB",
+  "sizes": {
+   "Makefile": "46 B",
+   "README.md": "759 B",
+   "poisson.cpp": "8 kB"
+  }
+ },
+ "06-fem": {
+  "zip": "13 kB",
+  "sizes": {
+   "Makefile": "58 B",
+   "README.md": "828 B",
+   "assembly.cpp": "8 kB",
+   "matrixfree.cpp": "11 kB"
+  }
+ },
+ "07-lbm": {
+  "zip": "9 kB",
+  "sizes": {
+   "Makefile": "45 B",
+   "README.md": "730 B",
+   "cavity.cpp": "6 kB"
+  }
+ },
+ "08-faces": {
+  "zip": "8 kB",
+  "sizes": {
+   "Makefile": "44 B",
+   "README.md": "635 B",
+   "faces.cpp": "6 kB"
+  }
+ },
+ "09-multi-gpu": {
+  "zip": "8 kB",
+  "sizes": {
+   "Makefile": "435 B",
+   "README.md": "717 B",
+   "heat_mpi.cpp": "5 kB"
+  }
+ },
+ "10-mixed": {
+  "zip": "8 kB",
+  "sizes": {
+   "Makefile": "45 B",
+   "README.md": "648 B",
+   "refine.cpp": "5 kB"
+  }
+ },
+ "11-ai": {
+  "zip": "11 kB",
+  "sizes": {
+   "README.md": "689 B",
+   "inverse_heat.py": "3 kB",
+   "learned_start.json": "2 kB",
+   "learned_start.py": "7 kB"
+  }
+ },
+ "12-roofline": {
+  "zip": "7 kB",
+  "sizes": {
+   "Makefile": "47 B",
+   "README.md": "567 B",
+   "roofline.cpp": "3 kB"
+  }
+ },
+ "13-routes": {
+  "zip": "14 kB",
+  "sizes": {
+   "CMakeLists.txt": "274 B",
+   "README.md": "736 B",
+   "check.h": "1 kB",
+   "kokkos.cpp": "1 kB",
+   "openacc.cpp": "951 B",
+   "opencl.cpp": "2 kB",
+   "openmp.cpp": "1 kB",
+   "routes.py": "5 kB",
+   "stdpar.cpp": "971 B",
+   "sycl.cpp": "1 kB"
+  }
+ },
+ "common": {
+  "sizes": {
+   "gpu.h": "3 kB",
+   "gpu_on_cpu.h": "4 kB",
+   "loops.h": "3 kB",
+   "rules.mk": "657 B"
+  }
+ },
+ "all": {
+  "zip": "58 kB"
+ }
+}

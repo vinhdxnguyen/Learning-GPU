@@ -1,0 +1,10 @@
+63^3 = 250047 unknowns, 8-byte numbers, residual down to 1e-08
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+centre value of the exact solution 0.056213
+      preconditioner  iterations  stencils   dots       time     residual     centre
+CPU   none                   157       158    472    77.8 ms      8.1e-09   0.056192
+CPU   Chebyshev               31       187     94    76.9 ms      3.8e-09   0.056192
+CPU   multigrid                7        36     22    39.0 ms      2.4e-09   0.056192
+GPU   none                   157       158    472          -      8.1e-09   0.056192
+GPU   Chebyshev               31       187     94          -      3.8e-09   0.056192
+GPU   multigrid                7        36     22          -      2.4e-09   0.056192

@@ -1,0 +1,7 @@
+512 x 512 cells, 200 steps, double precision
+NumPy, CPU                            375.5 ms   largest error 1.1e-14
+Numba, CPU                             21.9 ms   largest error 1.0e-14
+JAX, CPU                              137.4 ms   largest error 1.0e-14
+Warp, CPU                             253.8 ms   largest error 1.1e-14
+cupy                               not installed, skipped
+numba_cuda                         not installed, skipped

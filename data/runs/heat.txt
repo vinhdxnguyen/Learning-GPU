@@ -1,0 +1,5 @@
+1024 x 1024 cells, 400 steps, 8-byte numbers
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+CPU, one core             248.4 ms    1685.2 million cells/s   largest error 2.1e-14
+CPU, all cores            150.6 ms    2779.4 million cells/s   largest error 2.1e-14
+GPU logic check        largest error 2.1e-14

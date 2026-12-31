@@ -1,0 +1,10 @@
+15^3 = 3375 unknowns, 8-byte numbers, residual down to 1e-08
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+centre value of the exact solution 0.056213
+      preconditioner  iterations  stencils   dots       time     residual     centre
+CPU   none                    38        39    115     1.1 ms      4.3e-09   0.055881
+CPU   Chebyshev               10        61     31     1.4 ms      1.3e-09   0.055881
+CPU   multigrid                7        36     22     1.6 ms      1.3e-09   0.055881
+GPU   none                    38        39    115          -      4.3e-09   0.055881
+GPU   Chebyshev               10        61     31          -      1.3e-09   0.055881
+GPU   multigrid                7        36     22          -      1.3e-09   0.055881

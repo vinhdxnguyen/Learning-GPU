@@ -1,0 +1,6 @@
+1024 x 1024 unknowns, target residual 1e-11
+GPU path: GPU code emulated on the CPU (checks the logic, not the speed)
+                                  iterations      moved       time   CG believes  true residual
+CPU  all double                         3249   381.6 GB  5489.8 ms       9.9e-12        9.9e-12
+CPU  all float                          3579   210.2 GB  2909.1 ms       9.9e-12        6.5e-05
+CPU  float inside double, 4 rounds       5819   342.1 GB  4300.8 ms       1.8e-13        1.8e-13
