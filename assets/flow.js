@@ -90,10 +90,10 @@ export class CpuFlow {
     this.f = new Float32Array(9 * nx * ny); this.g = new Float32Array(9 * nx * ny); this.setSolid(this.solid); this.reset();
   }
   feq(q, rho, ux, uy) { const cu = 3 * (CX[q] * ux + CY[q] * uy); return W[q] * (rho - 1 + rho * (cu + 0.5 * cu * cu - 1.5 * (ux * ux + uy * uy))); }
-  /** Uniform flow with a slight sideways wave, so that a wake does not have to wait for rounding errors to start swinging. */
+  /** Uniform flow with a slight sideways push near the cylinder, so that the wake does not have to wait for rounding errors to start swinging. */
   reset() {
     const { nx, ny, u0 } = this, n = nx * ny;
-    for (let q = 0; q < 9; q++) for (let c = 0; c < n; c++) this.f[q * n + c] = this.feq(q, 1, u0, 0.03 * u0 * Math.sin(6 * Math.PI * (c % nx) / nx));
+    for (let q = 0; q < 9; q++) for (let c = 0; c < n; c++) this.f[q * n + c] = this.feq(q, 1, u0, 0.05 * u0 * Math.exp(-(((c % nx) / nx - 0.27) ** 2) / 0.002));
     this.g.set(this.f);
   }
   /** Cells next to an edge or a wall need care; all others take the short way. */
