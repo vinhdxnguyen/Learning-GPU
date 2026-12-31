@@ -271,7 +271,7 @@ const about = () => make(`<h1>About this course</h1>
 <ul>
 <li><b>CPU times</b> were measured on ${R.machine ?? 'one computer'}. It is a shared cloud computer: repeated runs differed by up to a factor of two in memory-bound loops. Yours will differ too.</li>
 <li><b>GPU code for NVIDIA and AMD</b> was compiled with Clang 18 against small stand-in headers, not with the vendors’ own compilers, and its logic was run on a CPU that plays the threads one after another. <b>It was not run on a real GPU.</b> Such an emulation finds wrong indices and missing barriers in many cases, but not every race.</li>
-<li><b>The lab code</b> ran correctly on a software implementation of WebGPU. Speeds in the lab are measured on your device.</li>
+<li><b>The lab code</b> ran correctly on a software implementation of WebGPU, and its CPU part in a desktop browser at phone width. It has not been tested on an iPhone. Speeds in the lab are measured on your device.</li>
 <li><b>GPU speeds in the text</b> come from the cited sources and belong to the hardware named there.</li>
 <li><b>Never run here:</b> the SYCL program, the CuPy and Numba CUDA routes, and the commands shown for OpenFOAM, MFEM, PhysicsNeMo and the solver libraries. They follow the documentation of these projects.</li>
 <li><b>Data sheets</b> state peaks. No solver reaches them.</li>

@@ -78,7 +78,7 @@ export function flowLab(host, { full = true } = {}) {
       } catch { g = { why: 'The GPU version could not start.' }; }
     }
     if (!sim) {
-      if (where === 'gpu') { why.textContent = `${g.why} Running on the CPU instead.`; where = 'cpu'; if (full) { nx = 256; ny = 96; solid = cylinder(nx, ny, D()); } }
+      if (where === 'gpu') { why.textContent = `${g.why} Running on the CPU instead.`; where = 'cpu'; if (full) { nx = 256; ny = 96; solid = cylinder(nx, ny, D()); mark(places, 'cpu', PLACES); mark(sizes, nx, SIZES); } }
       const c = canvas(), pen = c.getContext('2d'), s = new CpuFlow(nx, ny, u0); s.setSolid(solid); sim = { cpu: s, pen, image: pen.createImageData(nx, ny) };
     }
     per = sim.gpu ? 10 : 2; loop(me);
@@ -103,12 +103,14 @@ export function flowLab(host, { full = true } = {}) {
   };
   const down = e => { drawing = true; e.target.setPointerCapture(e.pointerId); wall(e); e.target.onpointermove = m => drawing && wall(m); e.target.onpointerup = e.target.onpointercancel = () => { drawing = false; }; };
   const why = el('p', { class: 'small', 'aria-live': 'polite' });
+  const mark = (box, value, list) => { [...(box?.children ?? [])].forEach((b, i) => b.setAttribute('aria-pressed', String(list[i][0] === value))); };
+  const PLACES = [['gpu', 'GPU'], ['cpu', 'CPU, one core']]; let places, sizes;
   host.append(stage, read);
   if (full) {
     const reOut = el('output', {}, String(Re)), pause = el('button', { type: 'button', class: 'button', onclick: () => { running = !running; pause.textContent = running ? 'Pause' : 'Go on'; } }, 'Pause');
     host.append(why, el('div', { class: 'controls' },
-      segments([['gpu', 'GPU'], ['cpu', 'CPU, one core']], where, v => { where = v; why.textContent = ''; start(true); }, 'Where to compute'),
-      segments(SIZES, nx, v => { nx = v; start(); }, 'Grid size'),
+      places = segments(PLACES, where, v => { where = v; why.textContent = ''; start(true); }, 'Where to compute'),
+      sizes = segments(SIZES, nx, v => { nx = v; start(); }, 'Grid size'),
       segments([[1, 'Rotation'], [0, 'Speed']], view, v => { view = v; }, 'What to show'),
       segments([[false, 'Finger draws walls'], [true, 'Finger erases']], erase, v => { erase = v; }, 'What drawing does'),
       el('label', { class: 'slide' }, 'Reynolds number', reOut, el('input', { type: 'range', min: 20, max: 400, step: 10, value: Re, oninput: e => { Re = +e.target.value; reOut.textContent = Re; } }))),
