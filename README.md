@@ -2,7 +2,17 @@
 
 A phone-friendly course on GPU programming for faster CFD and FEA, from the first kernel to solvers on several GPUs.
 
-**Open the app:** https://vinhdxnguyen.github.io/Learning-GPU/
+## Open the app
+
+**https://vinhdxnguyen.github.io/Learning-GPU/**
+
+On an iPhone:
+
+1. Open the link in Safari.
+2. Tap **Share**, then **Add to Home Screen**, then **Add**.
+3. Start the course from its icon, like any other app.
+
+It also runs in the browser of a computer or an Android phone. The GPU part of the labs needs WebGPU, which Safari has from iOS 26 on. Everything else works without it.
 
 ## What is inside
 
